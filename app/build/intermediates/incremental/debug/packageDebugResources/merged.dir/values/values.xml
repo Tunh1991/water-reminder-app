@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="colorAccent">#42A5F5</color>
+    <color name="colorPrimary">#1565C0</color>
+    <color name="colorPrimaryDark">#0D47A1</color>
+    <color name="success_green">#2E7D32</color>
+    <color name="water_blue">#1E88E5</color>
+    <color name="water_light">#BBDEFB</color>
+    <string name="app_name">Water Reminder</string>
+    <string name="com.google.firebase.crashlytics.mapping_file_id" ns1:ignore="UnusedResources,TypographyDashes" translatable="false">00000000000000000000000000000000</string>
+    <string name="default_web_client_id">385542314341-vqn1vjrh0uji9d23ss39b2ec15h3bmsr.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">385542314341</string>
+    <string name="google_api_key" translatable="false">AIzaSyDCNCCqWeVaGHGGcYOh8tiSC69H3FXiNvQ</string>
+    <string name="google_app_id" translatable="false">1:385542314341:android:7bbb4f3deffffc12cb298c</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDCNCCqWeVaGHGGcYOh8tiSC69H3FXiNvQ</string>
+    <string name="google_storage_bucket" translatable="false">water-reminder-1991.firebasestorage.app</string>
+    <string name="project_id" translatable="false">water-reminder-1991</string>
+    <style name="Theme.WaterReminder" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#1565C0</item>
+        <item name="colorPrimaryVariant">#0D47A1</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#42A5F5</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="android:statusBarColor">@color/colorPrimary</item>
+    </style>
+</resources>

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F8FF">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp">
+
+        <!-- Header -->
+        <TextView android:id="@+id/tvGreeting"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:text="Chào buổi sáng! 👋"
+            android:textSize="22sp" android:textStyle="bold" android:textColor="#0D47A1"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Progress Circle Card -->
+        <androidx.cardview.widget.CardView android:id="@+id/cardProgress"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:cardCornerRadius="20dp" app:cardElevation="4dp"
+            app:layout_constraintTop_toBottomOf="@id/tvGreeting"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="24dp" android:gravity="center">
+
+                <ProgressBar android:id="@+id/progressBar"
+                    style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+                    android:layout_width="match_parent" android:layout_height="20dp"
+                    android:max="100" android:progress="0"
+                    android:progressDrawable="@drawable/progress_blue" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center"
+                    android:layout_marginTop="12dp">
+
+                    <TextView android:id="@+id/tvTotalMl"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="0 ml" android:textSize="32sp"
+                        android:textStyle="bold" android:textColor="#1565C0" />
+
+                    <TextView android:id="@+id/tvGoalMl"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="/ 2000 ml" android:textSize="16sp"
+                        android:textColor="#607D8B" android:layout_marginStart="8dp" />
+                </LinearLayout>
+
+                <TextView android:id="@+id/tvPercent"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0%" android:textSize="14sp" android:textColor="#42A5F5"
+                    android:layout_marginTop="4dp" />
+
+                <TextView android:id="@+id/tvGoalStatus"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🎉 Đã đạt mục tiêu!" android:textSize="14sp"
+                    android:textColor="#2E7D32" android:textStyle="bold"
+                    android:layout_marginTop="8dp" android:visibility="gone" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Quick Add Buttons -->
+        <TextView android:id="@+id/tvQuickAdd"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:text="Thêm nhanh 💧" android:textSize="16sp" android:textStyle="bold"
+            android:textColor="#1A237E" android:layout_marginTop="20dp"
+            app:layout_constraintTop_toBottomOf="@id/cardProgress"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <LinearLayout android:id="@+id/layoutQuickAdd"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="8dp"
+            android:weightSum="4"
+            app:layout_constraintTop_toBottomOf="@id/tvQuickAdd"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <Button android:id="@+id/btn100ml"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="100ml"
+                android:backgroundTint="#42A5F5" android:layout_marginEnd="4dp" />
+
+            <Button android:id="@+id/btn200ml"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="200ml"
+                android:backgroundTint="#1E88E5" android:layout_marginEnd="4dp" />
+
+            <Button android:id="@+id/btn300ml"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="300ml"
+                android:backgroundTint="#1565C0" android:layout_marginEnd="4dp" />
+
+            <Button android:id="@+id/btnCustom"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Tùy chỉnh"
+                android:backgroundTint="#0D47A1" />
+        </LinearLayout>
+
+        <!-- Status bar -->
+        <TextView android:id="@+id/tvReminderStatus"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="🔕 Nhắc nhở: Tắt" android:textSize="13sp"
+            android:textColor="#607D8B" android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/layoutQuickAdd"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Bottom buttons -->
+        <LinearLayout android:id="@+id/layoutBottomBtns"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/tvReminderStatus"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <Button android:id="@+id/btnHistory"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="📋 Lịch sử"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_marginEnd="8dp" />
+
+            <Button android:id="@+id/btnSettings"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="⚙️ Cài đặt"
+                style="@style/Widget.Material3.Button.OutlinedButton" />
+        </LinearLayout>
+
+        <!-- Loading overlay -->
+        <ProgressBar android:id="@+id/loadingView"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:visibility="gone" android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/layoutBottomBtns"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
+
